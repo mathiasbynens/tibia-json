@@ -69,7 +69,7 @@
 		"name": "Amati's Echo",
 		"grade": "2",
 		"secret": false,
-		"points": 0
+		"points": 4
 	},
 	{
 		"name": "Ancient Splendor",
@@ -735,13 +735,13 @@
 		"name": "Echo Hunter",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 4
 	},
 	{
 		"name": "Echo Initiate",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 1
 	},
 	{
 		"name": "Echo Walker",
@@ -790,6 +790,12 @@
 		"grade": "1",
 		"secret": false,
 		"points": 3
+	},
+	{
+		"name": "Enlightened, Indeed",
+		"grade": "1",
+		"secret": false,
+		"points": 0
 	},
 	{
 		"name": "Enter zze Draken!",
@@ -2256,6 +2262,12 @@
 		"points": 1
 	},
 	{
+		"name": "Purrfectly Addicted",
+		"grade": "1",
+		"secret": true,
+		"points": 1
+	},
+	{
 		"name": "Pwned All Fur",
 		"grade": "3",
 		"secret": true,
@@ -2571,7 +2583,7 @@
 		"name": "Six Steps Ahead",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 2
 	},
 	{
 		"name": "Skilled Hunter",
