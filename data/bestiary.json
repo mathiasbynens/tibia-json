@@ -14917,9 +14917,9 @@
 	{
 		"name": "Walking Dread",
 		"bestiaryClass": "Undead",
-		"bestiaryLevel": "",
+		"bestiaryLevel": "Challenging",
 		"occurrence": "Common",
-		"charmPoints": 0,
+		"charmPoints": 100,
 		"experience": 18000,
 		"hitpoints": 25000,
 		"armor": 120,
