@@ -37,7 +37,9 @@ const analyzeAchievementData = (data) => {
 
 const analyzeBestiaryData = (data) => {
 	// Echo Warden charm points depend on the creature’s Bestiary difficulty.
+	// Only creatures with occurrence “Common” or “Uncommon” can appear in Echo raids.
 	// https://discord.com/channels/404607250607636481/404607636248592385/1526093617360277646
+	const echoOccurrences = new Set(['Common', 'Uncommon']);
 	const difficultyToEchoWardenPoints = new Map([
 		['Harmless', 1],
 		['Trivial', 2],
@@ -59,6 +61,7 @@ const analyzeBestiaryData = (data) => {
 		}
 		regularCharmPoints += points;
 		const difficulty = creature.bestiaryLevel;
+		if (!echoOccurrences.has(creature.occurrence)) continue;
 		if (!difficultyToEchoWardenPoints.has(difficulty)) {
 			console.log(
 				`Unknown echo warden charm points for ${name} with difficulty=${difficulty}`,
