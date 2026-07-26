@@ -732,10 +732,16 @@
 		"points": 1
 	},
 	{
+		"name": "Echo Conqueror",
+		"grade": "3",
+		"secret": true,
+		"points": 7
+	},
+	{
 		"name": "Echo Hunter",
 		"grade": "1",
 		"secret": false,
-		"points": 4
+		"points": 3
 	},
 	{
 		"name": "Echo Initiate",
@@ -747,7 +753,7 @@
 		"name": "Echo Walker",
 		"grade": "2",
 		"secret": false,
-		"points": 0
+		"points": 5
 	},
 	{
 		"name": "Efreet Ally",
