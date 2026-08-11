@@ -138,6 +138,12 @@
 		"points": 1
 	},
 	{
+		"name": "Aye-aye, Captain!",
+		"grade": "1",
+		"secret": false,
+		"points": 0
+	},
+	{
 		"name": "Baby Sitter",
 		"grade": "1",
 		"secret": true,
@@ -801,7 +807,7 @@
 		"name": "Enlightened, Indeed",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 2
 	},
 	{
 		"name": "Enter zze Draken!",
@@ -2250,6 +2256,12 @@
 		"points": 1
 	},
 	{
+		"name": "Principled",
+		"grade": "1",
+		"secret": false,
+		"points": 3
+	},
+	{
 		"name": "Prison Break",
 		"grade": "3",
 		"secret": false,
@@ -2448,6 +2460,12 @@
 		"points": 1
 	},
 	{
+		"name": "Rubber Ducking",
+		"grade": "2",
+		"secret": false,
+		"points": 0
+	},
+	{
 		"name": "Rumble in the Plant",
 		"grade": "2",
 		"secret": true,
@@ -2470,6 +2488,12 @@
 		"grade": "1",
 		"secret": true,
 		"points": 2
+	},
+	{
+		"name": "Sail Away!",
+		"grade": "1",
+		"secret": false,
+		"points": 1
 	},
 	{
 		"name": "Santa's Li'l Helper",
@@ -2764,6 +2788,12 @@
 		"grade": "1",
 		"secret": true,
 		"points": 1
+	},
+	{
+		"name": "Stakeholder",
+		"grade": "2",
+		"secret": false,
+		"points": 5
 	},
 	{
 		"name": "Starless Night",
