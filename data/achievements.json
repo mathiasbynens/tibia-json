@@ -141,7 +141,7 @@
 		"name": "Aye-aye, Captain!",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 2
 	},
 	{
 		"name": "Baby Sitter",
@@ -2319,7 +2319,7 @@
 		"name": "Radiant Nimbus",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 2
 	},
 	{
 		"name": "Raider in the Dark",
@@ -2463,7 +2463,7 @@
 		"name": "Rubber Ducking",
 		"grade": "2",
 		"secret": false,
-		"points": 0
+		"points": 5
 	},
 	{
 		"name": "Rumble in the Plant",
