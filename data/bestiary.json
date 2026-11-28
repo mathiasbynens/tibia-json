@@ -6916,6 +6916,25 @@
 		"healMod": 1
 	},
 	{
+		"name": "Hoarder Rat",
+		"bestiaryClass": "Mammal",
+		"bestiaryLevel": "Hard",
+		"occurrence": "Common",
+		"charmPoints": 50,
+		"experience": 4400,
+		"hitpoints": 4000,
+		"armor": 35,
+		"mitigation": 1.56,
+		"physicalDmgMod": 1.1,
+		"earthDmgMod": 1.1,
+		"fireDmgMod": 1,
+		"deathDmgMod": 0.75,
+		"energyDmgMod": 1,
+		"holyDmgMod": 0.75,
+		"iceDmgMod": 0.75,
+		"healMod": 1
+	},
+	{
 		"name": "Honey Elemental",
 		"bestiaryClass": "Elemental",
 		"bestiaryLevel": "Medium",
