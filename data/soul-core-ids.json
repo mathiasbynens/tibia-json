@@ -3334,5 +3334,53 @@
 	{
 		"name": "moonstone overseer soul core",
 		"id": "54632"
+	},
+	{
+		"name": "omega bulwark soul core",
+		"id": "55786"
+	},
+	{
+		"name": "omega bastion soul core",
+		"id": "55787"
+	},
+	{
+		"name": "omega battler soul core",
+		"id": "55788"
+	},
+	{
+		"name": "omega moonbreaker soul core",
+		"id": "55789"
+	},
+	{
+		"name": "omega cinderflayer soul core",
+		"id": "55790"
+	},
+	{
+		"name": "omega rampart soul core",
+		"id": "55791"
+	},
+	{
+		"name": "giant rat soul core",
+		"id": "55792"
+	},
+	{
+		"name": "greedcarrier rat soul core",
+		"id": "55793"
+	},
+	{
+		"name": "hoarder rat soul core",
+		"id": "55794"
+	},
+	{
+		"name": "greed elemental soul core",
+		"id": "55795"
+	},
+	{
+		"name": "greedweaver soul core",
+		"id": "55796"
+	},
+	{
+		"name": "greater greed soul core",
+		"id": "55797"
 	}
 ]

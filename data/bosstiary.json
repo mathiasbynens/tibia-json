@@ -32,6 +32,10 @@
 		"bosstiaryClass": "Archfoe"
 	},
 	{
+		"name": "Banner's Nemesis",
+		"bosstiaryClass": "Archfoe"
+	},
+	{
 		"name": "Bibby Bloodbath",
 		"bosstiaryClass": "Archfoe"
 	},
@@ -381,6 +385,10 @@
 	},
 	{
 		"name": "The Gravedigger",
+		"bosstiaryClass": "Archfoe"
+	},
+	{
+		"name": "The Greedking",
 		"bosstiaryClass": "Archfoe"
 	},
 	{
@@ -749,6 +757,18 @@
 	},
 	{
 		"name": "Rakesh Moonfang",
+		"bosstiaryClass": "Bane"
+	},
+	{
+		"name": "Ratasha",
+		"bosstiaryClass": "Bane"
+	},
+	{
+		"name": "Rathena",
+		"bosstiaryClass": "Bane"
+	},
+	{
+		"name": "Rathilda",
 		"bosstiaryClass": "Bane"
 	},
 	{

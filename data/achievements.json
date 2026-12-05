@@ -768,6 +768,12 @@
 		"points": 3
 	},
 	{
+		"name": "Eight Legs to Party",
+		"grade": "1",
+		"secret": false,
+		"points": 0
+	},
+	{
 		"name": "Elementary, My Dear",
 		"grade": "1",
 		"secret": false,
@@ -796,6 +802,12 @@
 		"grade": "1",
 		"secret": false,
 		"points": 2
+	},
+	{
+		"name": "Enemy Mine",
+		"grade": "2",
+		"secret": false,
+		"points": 5
 	},
 	{
 		"name": "Engine Driver",
@@ -900,6 +912,12 @@
 		"points": 1
 	},
 	{
+		"name": "Feeling Lucky",
+		"grade": "1",
+		"secret": false,
+		"points": 1
+	},
+	{
 		"name": "Feral Trapper",
 		"grade": "1",
 		"secret": false,
@@ -994,6 +1012,12 @@
 		"grade": "1",
 		"secret": true,
 		"points": 1
+	},
+	{
+		"name": "Forged in Conflict",
+		"grade": "1",
+		"secret": false,
+		"points": 0
 	},
 	{
 		"name": "Fountain of Life",
@@ -1530,6 +1554,12 @@
 		"points": 2
 	},
 	{
+		"name": "Just One More",
+		"grade": "1",
+		"secret": false,
+		"points": 1
+	},
+	{
 		"name": "Just in Time",
 		"grade": "1",
 		"secret": false,
@@ -1594,6 +1624,12 @@
 		"grade": "1",
 		"secret": false,
 		"points": 3
+	},
+	{
+		"name": "Last of Xenom's Men",
+		"grade": "1",
+		"secret": true,
+		"points": 2
 	},
 	{
 		"name": "Let the Sunshine In",
@@ -2010,6 +2046,12 @@
 		"points": 3
 	},
 	{
+		"name": "Never Enough",
+		"grade": "1",
+		"secret": true,
+		"points": 1
+	},
+	{
 		"name": "Never Surrender",
 		"grade": "1",
 		"secret": false,
@@ -2088,6 +2130,12 @@
 		"points": 1
 	},
 	{
+		"name": "Omega Knight",
+		"grade": "1",
+		"secret": false,
+		"points": 0
+	},
+	{
 		"name": "One Foot Vs. Many",
 		"grade": "1",
 		"secret": false,
@@ -2104,6 +2152,12 @@
 		"grade": "2",
 		"secret": false,
 		"points": 6
+	},
+	{
+		"name": "Onyx Treasure Run",
+		"grade": "1",
+		"secret": true,
+		"points": 1
 	},
 	{
 		"name": "Oops",
@@ -2140,6 +2194,12 @@
 		"grade": "1",
 		"secret": true,
 		"points": 1
+	},
+	{
+		"name": "Party in the Saddle",
+		"grade": "1",
+		"secret": false,
+		"points": 0
 	},
 	{
 		"name": "Passionate Kisser",
@@ -2328,6 +2388,12 @@
 		"points": 6
 	},
 	{
+		"name": "Rat Pack",
+		"grade": "1",
+		"secret": false,
+		"points": 0
+	},
+	{
 		"name": "Rathleton Citizen",
 		"grade": "1",
 		"secret": false,
@@ -2350,6 +2416,12 @@
 		"grade": "1",
 		"secret": false,
 		"points": 1
+	},
+	{
+		"name": "Ratvocat",
+		"grade": "1",
+		"secret": false,
+		"points": 2
 	},
 	{
 		"name": "Razing!",
@@ -2398,6 +2470,24 @@
 		"grade": "1",
 		"secret": false,
 		"points": 1
+	},
+	{
+		"name": "Riding in Luxury",
+		"grade": "1",
+		"secret": false,
+		"points": 2
+	},
+	{
+		"name": "Riding in Prestige",
+		"grade": "1",
+		"secret": false,
+		"points": 0
+	},
+	{
+		"name": "Riding in Style",
+		"grade": "1",
+		"secret": false,
+		"points": 2
 	},
 	{
 		"name": "Rift Warrior",
