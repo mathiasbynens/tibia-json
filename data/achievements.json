@@ -390,6 +390,12 @@
 		"points": 2
 	},
 	{
+		"name": "Certified Tasty",
+		"grade": "1",
+		"secret": true,
+		"points": 3
+	},
+	{
 		"name": "Champion of Chazorai",
 		"grade": "2",
 		"secret": false,
@@ -2391,7 +2397,7 @@
 		"name": "Rat Pack",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 2
 	},
 	{
 		"name": "Rathleton Citizen",
@@ -2481,7 +2487,7 @@
 		"name": "Riding in Prestige",
 		"grade": "1",
 		"secret": false,
-		"points": 0
+		"points": 2
 	},
 	{
 		"name": "Riding in Style",
@@ -3003,7 +3009,7 @@
 		"name": "Taskaholic",
 		"grade": "3",
 		"secret": false,
-		"points": 0
+		"points": 7
 	},
 	{
 		"name": "Taskmaster",
