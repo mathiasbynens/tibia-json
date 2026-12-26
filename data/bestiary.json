@@ -9587,7 +9587,7 @@
 		"mitigation": 4.87,
 		"physicalDmgMod": 0.8,
 		"earthDmgMod": 1,
-		"fireDmgMod": 1.1,
+		"fireDmgMod": 1.11,
 		"deathDmgMod": 1.2,
 		"energyDmgMod": 1,
 		"holyDmgMod": 0.6,
